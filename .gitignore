@@ -1,7 +1,10 @@
-node_modules
-dist
 .env
-.env.local
-.env.*.local
-*.log
-.DS_Store
+client_secret.json
+token.json
+secrets/
+*.db
+*.db-journal
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
